@@ -4,7 +4,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const text = `Dear Human, I resign effective immediately: the food bowl was half-empty twice, and the sunny spot has been reassigned to laundry.`;
+const text = `Dear Human, I hereby resign: you closed the bathroom door, served yesterday's chicken, and called my 3 a.m. sprint 'a problem.'`;
 
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 mkdirSync(outputDir, { recursive: true });
